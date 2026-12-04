@@ -21,6 +21,7 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.22225224
     description: "Version DOI — v1.2.0 specifically"
+url: "https://canlah.ai/lab/seven-engines/"
 repository-code: "https://github.com/Canlah-AI/seven-engines-geo-forensics"
 keywords:
   - generative engine optimization
